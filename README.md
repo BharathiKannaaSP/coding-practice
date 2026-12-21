@@ -97,7 +97,8 @@ after a shallow copy, and describe the difference between a constructor's
 
 Explore `Codes/reverse.js`, `fibonacci.js`, `findDup.js`, `freq.js`,
 `compressString.js`, `anagram.js`, `palindrome.js`, `twoSum.js`,
-`fillZeroLast.js`, `missingNumber.js`, `minmax.js`, and `groupByObject.js`.
+`fillZeroLast.js`, `missingNumber.js`, `minmax.js`, `secondLargest.js`,
+`mergeSortedArray.js`, and `groupByObject.js`.
 
 | Pattern | Example | Interview discussion |
 |---|---|---|
@@ -110,7 +111,13 @@ Explore `Codes/reverse.js`, `fibonacci.js`, `findDup.js`, `freq.js`,
 
 The iterative Fibonacci example returns an array, so it uses O(n) output space;
 computing only the nth value can use O(1) auxiliary space. Naive recursive
-Fibonacci takes exponential time and O(n) stack space.
+Fibonacci takes exponential time and O(n) stack space; the memoized example
+reduces the work to O(n) time and O(n) space.
+
+`missingNumber.js` includes a sum-based solution for exactly one missing value
+from `1..n` and a Set-based solution for multiple missing values.
+`minmax.js` scans once, handles all-positive and all-negative arrays, and
+returns `null` for an empty array.
 
 **Practice:** Explain why default `Array.prototype.sort()` compares strings,
 how to sort numbers, and why sorting mutates the original array. Consider
@@ -122,6 +129,12 @@ Unicode code points and grapheme clusters when reversing user-visible text.
   sorted input.
 - `Codes/binarySearch.js`: binary search requires sorted input, takes
   O(log n) time and O(1) extra space, and returns `-1` when not found.
+- `Codes/findPeakElement.js`: binary search finds a local peak index in O(log n)
+  time and O(1) extra space; it returns `-1` for an empty array.
+- `Codes/mergeSortedArray.js`: merges two already-sorted arrays in O(n + m)
+  time and O(n + m) output space.
+- `Codes/secondLargest.js`: finds the second distinct-largest value in O(n)
+  time and O(1) extra space; it returns `null` when there is no such value.
 - `Codes/bubbleSort.js`: bubble sort takes O(n²) worst-case time, O(n) best-case
   time with its early exit, and sorts the input array in place.
 - `Codes/longestNonRepeatChar.js`: a set and two pointers maintain a window
@@ -131,9 +144,9 @@ Unicode code points and grapheme clusters when reversing user-visible text.
 - `Codes/longestPrefix.js`: compares prefixes across strings; discuss the empty
   input case before using it as a general-purpose function.
 
-**Optimization exercise:** In the sliding-window solution, store the best start
-and length while scanning and call `slice` once at the end. Explain why each
-character enters and leaves the window at most once.
+**Optimization exercise:** Track the best start and length while scanning and
+call `slice` once at the end. Explain why each character enters and leaves the
+window at most once.
 
 **Practice:** Adapt binary search to find the first occurrence of a duplicate;
 explain why the loop uses `left <= right`.

@@ -1,4 +1,4 @@
-Array.prototype.myFlat = function (depth) {
+Array.prototype.myFlat = function (depth = 1) {
   let result = [];
 
   for (let i = 0; i < this.length; i++) {
@@ -12,7 +12,7 @@ Array.prototype.myFlat = function (depth) {
   return result;
 };
 
-function flattenArray(arr, depth) {
+function flattenArray(arr, depth = 1) {
   let result = [];
 
   for (let i = 0; i < arr.length; i++) {
@@ -28,5 +28,6 @@ function flattenArray(arr, depth) {
 
 console.log([1, 2, 3, [4, 5], 6, [7, [8]]].flat(2));
 console.log([1, 2, 3, [4, 5], 6, [7, [8]]].myFlat(2));
+console.log([1, 2, 3, [4, 5], 6, [7, [8]]].myFlat());
 
 console.log(flattenArray([1, 2, 3, [4, 5], 6, [7, [8]]], 2));

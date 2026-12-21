@@ -1,0 +1,199 @@
+Key Areas to Focus (4.6 YOE React Developer)
+✅ React.js Core Concepts
+
+JSX: How JSX works, JSX vs HTML
+
+Components:
+
+Functional vs Class Components
+
+Props & State
+
+Hooks:
+
+useState, useEffect, useRef, useMemo, useCallback, useContext
+
+Custom Hooks
+
+Lifecycle Methods
+
+Conditional Rendering
+
+Lists and Keys
+
+Forms Handling
+
+Lifting State Up
+
+React Router (v6+)
+
+Error Boundaries
+
+React Context API vs Redux
+
+✅ Advanced React
+
+Code Splitting & Lazy Loading (React.lazy, Suspense)
+
+Performance Optimization
+
+Memoization
+
+Preventing unnecessary re-renders
+
+Virtualization
+
+Reconciliation Algorithm
+
+Controlled vs Uncontrolled Components
+
+HOCs vs Render Props vs Hooks
+
+🧠 JavaScript (You MUST Be Strong Here)
+
+ES6+ features (spread, rest, destructuring, arrow functions)
+
+Closures, Hoisting, Scope
+
+Promises, async/await
+
+Event Loop & Call Stack
+
+this keyword
+
+Prototypes & Inheritance
+
+Array methods (map, filter, reduce, find, etc.)
+
+💡 Coding/DSA (Leetcode-Easy to Medium)
+
+Expect small-medium problems like:
+
+Reverse a string
+
+Debounce/Throttle functions
+
+Array manipulation (e.g. flatten, chunk)
+
+Palindrome check
+
+FizzBuzz
+
+Binary Search
+
+Sliding Window/Two Pointer
+
+Recursion-based problems
+
+Try solving on:
+
+Leetcode Easy-Medium
+
+Frontend-specific DSA
+
+🧰 Tools, Ecosystem, and Build
+
+NPM/Yarn
+
+Webpack/Babel (basics)
+
+ESLint/Prettier
+
+Git (basics)
+
+CI/CD (basic knowledge)
+
+Testing:
+
+Unit testing with Jest + React Testing Library
+
+Component Testing
+
+Mocking APIs
+
+🌐 API & Asynchronous Handling
+
+fetch, axios
+
+Handling loading/error states
+
+Caching (SW, React Query, etc.)
+
+REST APIs vs GraphQL (basic understanding)
+
+🧱 UI Libraries & CSS
+
+TailwindCSS, Material UI, Bootstrap or AntD
+
+Styled-components, CSS Modules, SASS
+
+CSS Flexbox, Grid, Media Queries
+
+⚙️ System Design (Frontend-Level)
+
+You're not expected to design a whole system like a backend engineer, but expect:
+
+Component hierarchy design
+
+Props/state distribution
+
+How to handle large-scale applications (folder structure, state management)
+
+Performance improvements
+
+Lazy loading routes/components
+
+🗣️ Behavioral/HR Questions (Verizon style)
+
+Prepare for:
+
+"Tell me about yourself"
+
+Challenges you've faced with React
+
+Team collaboration
+
+Handling deadlines/conflicts
+
+STAR method answers
+
+🧪 Sample Interview Questions
+React:
+
+What are React hooks? How does useEffect work?
+
+Explain React's Virtual DOM and reconciliation.
+
+How would you optimize a React app with performance issues?
+
+What's the difference between context and Redux?
+
+How does useMemo differ from useCallback?
+
+JS:
+
+What is the difference between let, var, and const?
+
+How does event bubbling work in JavaScript?
+
+Explain debounce and throttle. When would you use them?
+
+Coding:
+
+Implement a custom debounce function in JS
+
+Find the first non-repeating character in a string
+
+Flatten a deeply nested array
+
+📚 Resources
+
+React Docs – https://reactjs.org
+
+Frontend Interview Handbook – https://frontendinterviewhandbook.com/
+
+JS Info – https://javascript.info/
+
+Leetcode Top Interview Questions
+
+System Design for Frontend Engineers – ByteByteGo or Grokking
